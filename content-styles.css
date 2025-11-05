@@ -1,0 +1,410 @@
+/* Estilos Específicos para Páginas de Conteúdo */
+
+.content-header {
+    padding: 120px 0 60px;
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    color: white;
+    text-align: center;
+}
+
+.content-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.content-subtitle {
+    font-size: 1.25rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.content-section {
+    padding: 60px 0;
+}
+
+.content-grid {
+    display: grid;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.content-card {
+    background: var(--bg-white);
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    border-left: 5px solid var(--primary-color);
+}
+
+.content-card h2 {
+    font-size: 2rem;
+    color: var(--text-dark);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.content-card p {
+    font-size: 1.1rem;
+    color: var(--text-medium);
+    margin-bottom: 2rem;
+    line-height: 1.7;
+}
+
+.signal-types {
+    display: grid;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.signal-item {
+    background: var(--bg-light);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.signal-item h3 {
+    font-size: 1.25rem;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+}
+
+.signal-item p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.signal-example {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+/* Estilos dos Sinais Visuais */
+.signal-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+.signal-circle.red {
+    background: white;
+    border-color: #dc2626;
+    color: #dc2626;
+}
+
+.signal-circle.blue {
+    background: #2563eb;
+    border-color: #1d4ed8;
+    color: white;
+}
+
+.signal-circle.white {
+    background: white;
+    border-color: #374151;
+    color: #374151;
+}
+
+.signal-triangle {
+    width: 60px;
+    height: 60px;
+    background: #fbbf24;
+    border: 3px solid #dc2626;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.signal-triangle .signal-icon {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.2rem;
+}
+
+.signal-rectangle {
+    width: 80px;
+    height: 60px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid;
+    font-weight: bold;
+}
+
+.signal-rectangle.blue {
+    background: #2563eb;
+    border-color: #1d4ed8;
+    color: white;
+}
+
+.signal-rectangle.green {
+    background: #059669;
+    border-color: #047857;
+    color: white;
+}
+
+.signal-rectangle.white {
+    background: white;
+    border-color: #374151;
+    color: #374151;
+}
+
+.signal-icon {
+    font-size: 1.5rem;
+}
+
+.signal-text {
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+/* Semáforos */
+.traffic-light {
+    width: 40px;
+    height: 100px;
+    background: #374151;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    padding: 8px;
+    border: 2px solid #1f2937;
+}
+
+.light {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 1px solid rgba(0,0,0,0.2);
+}
+
+.light.red {
+    background: #dc2626;
+    box-shadow: 0 0 10px rgba(220, 38, 38, 0.5);
+}
+
+.light.yellow {
+    background: #f59e0b;
+    box-shadow: 0 0 10px rgba(245, 158, 11, 0.5);
+}
+
+.light.green {
+    background: #059669;
+    box-shadow: 0 0 10px rgba(5, 150, 105, 0.5);
+}
+
+.traffic-light.red-light .light.red,
+.traffic-light.yellow-light .light.yellow,
+.traffic-light.green-light .light.green {
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.8;
+        transform: scale(1.05);
+    }
+}
+
+/* Seção de Prática */
+.practice-section {
+    padding: 60px 0;
+    background: var(--bg-light);
+}
+
+.practice-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.practice-content h3 {
+    font-size: 1.75rem;
+    color: var(--text-dark);
+    margin-bottom: 2rem;
+}
+
+.tips-list {
+    list-style: none;
+    text-align: left;
+    margin: 2rem 0;
+}
+
+.tips-list li {
+    background: var(--bg-white);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+    font-size: 1.1rem;
+}
+
+.practice-quiz {
+    background: var(--bg-white);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    margin-top: 2rem;
+}
+
+.practice-quiz h3 {
+    margin-bottom: 1rem;
+}
+
+.practice-quiz p {
+    margin-bottom: 1.5rem;
+    color: var(--text-medium);
+}
+
+/* Notas Importantes */
+.important-notes {
+    padding: 60px 0;
+}
+
+.notes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.note-card {
+    padding: 2rem;
+    border-radius: 12px;
+    border-left: 5px solid;
+}
+
+.note-card.important {
+    background: #fef2f2;
+    border-color: #dc2626;
+}
+
+.note-card.warning {
+    background: #fffbeb;
+    border-color: #f59e0b;
+}
+
+.note-card.info {
+    background: #eff6ff;
+    border-color: #2563eb;
+}
+
+.note-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.note-card p {
+    color: var(--text-medium);
+    line-height: 1.6;
+}
+
+/* Navegação de Voltar */
+.back-nav {
+    margin-bottom: 2rem;
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.back-link:hover {
+    color: var(--primary-dark);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .content-header {
+        padding: 100px 0 40px;
+    }
+    
+    .content-title {
+        font-size: 2.5rem;
+    }
+    
+    .content-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .content-card {
+        padding: 2rem;
+    }
+    
+    .content-card h2 {
+        font-size: 1.75rem;
+    }
+    
+    .signal-example {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+    
+    .signal-circle,
+    .signal-triangle,
+    .signal-rectangle {
+        transform: scale(0.8);
+    }
+    
+    .notes-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .tips-list li {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .content-title {
+        font-size: 2rem;
+    }
+    
+    .content-card {
+        padding: 1.5rem;
+    }
+    
+    .signal-types {
+        gap: 1.5rem;
+    }
+    
+    .signal-item {
+        padding: 1rem;
+    }
+    
+    .practice-quiz {
+        padding: 1.5rem;
+    }
+    
+    .note-card {
+        padding: 1.5rem;
+    }
+}

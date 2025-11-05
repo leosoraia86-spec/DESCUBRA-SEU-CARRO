@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Escola Digital - Aprenda a Dirigir</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1>🚗 Auto Escola Digital</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Início</a></li>
+                    <li><a href="#teoria" class="nav-link">Teoria</a></li>
+                    <li><a href="#simulado" class="nav-link">Simulado</a></li>
+                    <li><a href="#dicas" class="nav-link">Dicas</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Aprenda a Dirigir com Segurança</h1>
+                    <p class="hero-description">
+                        Domine as regras de trânsito, prepare-se para a prova teórica e torne-se um motorista responsável com nosso conteúdo educativo completo.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#teoria" class="btn btn-primary">Começar Aprendizado</a>
+                        <a href="#simulado" class="btn btn-secondary">Fazer Simulado</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="car-icon">🚗</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2 class="section-title">Por Que Escolher Nosso Curso?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📚</div>
+                        <h3>Conteúdo Completo</h3>
+                        <p>Todas as regras de trânsito explicadas de forma clara e objetiva</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Simulados Realistas</h3>
+                        <p>Provas práticas com perguntas semelhantes às do DETRAN</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Aprendizado Rápido</h3>
+                        <p>Método eficiente para você aprender no seu ritmo</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>Direção Defensiva</h3>
+                        <p>Técnicas para dirigir com segurança e prevenção de acidentes</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="teoria" class="theory-section">
+            <div class="container">
+                <h2 class="section-title">Conteúdo Teórico</h2>
+                <div class="theory-grid">
+                    <div class="theory-card">
+                        <h3>🚦 Sinais de Trânsito</h3>
+                        <p>Aprenda todos os tipos de sinais: regulamentares, de advertência e indicativos</p>
+                        <a href="#sinais" class="btn btn-outline">Ver Detalhes</a>
+                    </div>
+                    <div class="theory-card">
+                        <h3>📋 Regras de Circulação</h3>
+                        <p>Normas básicas de circulação, prioridades e direitos de passagem</p>
+                        <a href="#regras" class="btn btn-outline">Ver Detalhes</a>
+                    </div>
+                    <div class="theory-card">
+                        <h3>🚗 Mecânica Básica</h3>
+                        <p>Noções fundamentais sobre o funcionamento do veículo</p>
+                        <a href="#mecanica" class="btn btn-outline">Ver Detalhes</a>
+                    </div>
+                    <div class="theory-card">
+                        <h3>⚠️ Primeiros Socorros</h3>
+                        <p>Procedimentos básicos em caso de acidentes de trânsito</p>
+                        <a href="#socorros" class="btn btn-outline">Ver Detalhes</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="simulado" class="quiz-section">
+            <div class="container">
+                <h2 class="section-title">Simulado de Provão</h2>
+                <div class="quiz-intro">
+                    <p>Teste seus conhecimentos com nosso simulado gratuito. Questões semelhantes às da prova oficial do DETRAN.</p>
+                    <button id="startQuiz" class="btn btn-primary">Iniciar Simulado</button>
+                </div>
+                <div id="quizContainer" class="quiz-container" style="display: none;">
+                    <div class="quiz-header">
+                        <span id="questionNumber">Questão 1 de 10</span>
+                        <span id="score">Pontuação: 0</span>
+                    </div>
+                    <div id="question" class="question"></div>
+                    <div id="options" class="options"></div>
+                    <div class="quiz-controls">
+                        <button id="nextBtn" class="btn btn-primary" disabled>Próxima</button>
+                        <button id="finishBtn" class="btn btn-success" style="display: none;">Finalizar</button>
+                    </div>
+                </div>
+                <div id="quizResult" class="quiz-result" style="display: none;">
+                    <h3>Resultado do Simulado</h3>
+                    <p id="finalScore"></p>
+                    <p id="resultMessage"></p>
+                    <button id="restartQuiz" class="btn btn-primary">Refazer Simulado</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="dicas" class="tips-section">
+            <div class="container">
+                <h2 class="section-title">Dicas de Direção Defensiva</h2>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h3>Mantenha a Distância de Segurança</h3>
+                        <p>Deixe pelo menos 2 segundos de distância do veículo à frente. Em condições adversas, aumente para 4 segundos.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h3>Antecipe-se aos Perigos</h3>
+                        <p>Fique atento ao comportamento de outros motoristas, pedestres e condições da via.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h3>Respeite os Limites de Velocidade</h3>
+                        <p>A velocidade adequada reduz o risco de acidentes e melhora o tempo de reação.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h3>Evite Distrações</h3>
+                        <p>Não use celular, ajuste equipamentos antes de sair e mantenha a atenção no trânsito.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Auto Escola Digital</h3>
+                    <p>Preparando motoristas conscientes e responsáveis para um trânsito mais seguro.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#teoria">Teoria</a></li>
+                        <li><a href="#simulado">Simulado</a></li>
+                        <li><a href="#dicas">Dicas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>📧 contato@autoescoladigital.com.br</p>
+                    <p>📱 (11) 99999-9999</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Auto Escola Digital. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
